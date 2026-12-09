@@ -1,0 +1,33 @@
+# MicroLens MMCTR – multimodal + graph + Mamba4Rec
+# Python >= 3.10 recommended.
+#
+# PyTorch: for GPU, install the wheel matching your CUDA version first
+# (see https://pytorch.org/get-started/locally/), then run:
+#   pip install -r requirements.txt
+
+# --- Deep learning ---
+torch>=2.1
+transformers>=4.40        # BERT (text) + CLIP (image) encoders
+
+# --- CTR framework (Section 4) ---
+fuxictr==2.3.7
+keras-preprocessing       # imported by fuxictr
+pyyaml>=5.1
+h5py
+polars
+
+# --- Data / numerics ---
+numpy>=1.24               # NumPy 2.x works: the notebook patches removed aliases for fuxictr
+pandas>=2.0
+pyarrow                   # parquet I/O
+scipy                     # sparse co-occurrence matrices
+scikit-learn              # roc_auc_score
+pillow                    # image loading
+tqdm
+
+# --- Dataset download ---
+kagglehub
+
+# --- Notebook runtime (optional) ---
+jupyterlab
+ipykernel
